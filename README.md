@@ -101,32 +101,6 @@ python -m pytest -v
 GitHub Actions runs tests on pushes and pull requests with Python 3.10, 3.11,
 and 3.12.
 
-## Publish to GitHub
-
-1. Create a GitHub repository named `crypto-security-lab`.
-2. Extract this ZIP and open a terminal in the extracted directory.
-3. Run:
-
-```bash
-git init
-git add .
-git status
-git commit -m "Initial commit: cryptography security lab"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/crypto-security-lab.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your actual GitHub username. Review `git status`
-before committing; do not include secrets or private data.
-
-Suggested repository description:
-
-> Educational Python lab demonstrating AES-256-GCM, ChaCha20-Poly1305,
-> Twofish, Scrypt key derivation, and ciphertext integrity testing.
-
-Suggested topics: `python`, `cryptography`, `cybersecurity`, `aes-256`,
-`chacha20`, `twofish`, `blue-team`.
 
 ## Portfolio description
 
